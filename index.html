@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator — CodeAlpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- HISTORY PANEL -->
+    <div class="history-panel">
+      <div class="history-head">
+        <span>History</span>
+        <button id="clearHistory" title="Clear history">Clear</button>
+      </div>
+      <ul class="history-list" id="historyList">
+        <li class="empty">No calculations yet</li>
+      </ul>
+    </div>
+
+    <!-- CALCULATOR -->
+    <div class="calculator">
+      <div class="display">
+        <div class="expression" id="expression"></div>
+        <div class="current" id="current">0</div>
+      </div>
+      <div class="buttons">
+        <button class="clear" data-action="clear">AC</button>
+        <button data-action="delete">DEL</button>
+        <button class="op" data-op="%">%</button>
+        <button class="op" data-op="/">÷</button>
+
+        <button data-num="7">7</button>
+        <button data-num="8">8</button>
+        <button data-num="9">9</button>
+        <button class="op" data-op="*">×</button>
+
+        <button data-num="4">4</button>
+        <button data-num="5">5</button>
+        <button data-num="6">6</button>
+        <button class="op" data-op="-">−</button>
+
+        <button data-num="1">1</button>
+        <button data-num="2">2</button>
+        <button data-num="3">3</button>
+        <button class="op" data-op="+">+</button>
+
+        <button class="span-two" data-num="0">0</button>
+        <button data-num=".">.</button>
+        <button class="equals" data-action="equals">=</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
